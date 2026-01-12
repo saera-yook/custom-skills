@@ -1,0 +1,7 @@
+package {{BASE_PACKAGE}}.domain.{{domain}};
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface {{Domain}}Repository extends JpaRepository<{{Domain}}, Long> {
+
+}
